@@ -1,0 +1,55 @@
+.sp-public { min-height:100svh; background:var(--bg); color:var(--text); font:16px/1.55 var(--sans); text-align:left; }
+#root:has(.sp-public) { padding:0; width:100%; max-width:none; }
+.sp-wrap { width:min(100% - 32px, 820px); margin:auto; padding-block:24px 48px; overflow-wrap:anywhere; }
+.sp-public :is(h1,h2,h3) { color:var(--text); letter-spacing:-.03em; margin:0; }
+.sp-public h1 { font-size:clamp(32px,5vw,52px); line-height:1.14; }
+.sp-public h2 { margin-bottom:16px; font-size:24px; }
+.sp-public h3 { font-size:18px; }
+.sp-public :is(p,small,time,footer) { color:var(--text-muted); }
+.sp-public a { color:var(--accent-soft); }
+.sp-public header p, .sp-card p, .sp-timeline p { white-space:pre-wrap; overflow-wrap:anywhere; }
+.sp-row,.sp-scale { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.sp-top { margin-bottom:40px; }
+.sp-public section,.sp-public footer { margin-top:32px; }
+.sp-banner,.sp-card { border:1px solid var(--border); border-radius:12px; padding:clamp(14px,3vw,24px); margin-block:12px; }
+.sp-public :is(.sp-banner,.sp-card) { background:var(--surface); }
+.sp-banner { margin-block:24px; font-size:clamp(19px,4vw,26px); font-weight:650; }
+.sp-pill { display:inline-flex; align-items:center; gap:8px; }
+.sp-pill:before,.sp-live { content:""; display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--signal,var(--text-muted)); }
+.sp-live,[data-state=up],[data-state=operational] { --signal:var(--success); }
+[data-state=down],[data-state=major_outage] { --signal:var(--danger); }
+[data-state=degraded],[data-state=partial_outage] { --signal:color-mix(in srgb,var(--success),var(--danger)); }
+.sp-bars { display:grid; grid-template-columns:repeat(90,minmax(0,1fr)); gap:clamp(0px,.13vw,2px); }
+.sp-bars button { min-width:0; margin:0; padding:0; height:30px; border:0; border-radius:2px; background:var(--signal,var(--border)); }
+.sp-bars button:is(:focus-visible,:hover) { outline:2px solid var(--text); outline-offset:1px; z-index:1; }
+.sp-scale { font-size:12px; color:var(--text-muted); margin-top:8px; }
+.sp-scale:before { content:""; height:1px; background:var(--border); flex:1; order:1; }
+.sp-scale span:last-child { order:2; }
+.sp-public footer { border-top:1px solid var(--border); padding-top:20px; font-size:14px; }
+.sp-timeline { list-style:none; padding-left:16px; border-left:2px solid var(--border); text-align:left; }
+.sp-timeline time { display:block; font-size:13px; }
+.sp-label { text-transform:capitalize; }
+.sp-owner,.sp-editor { text-align:left; }
+.sp-owner { max-width:760px; width:100%; margin:auto; }
+.sp-owner fieldset { padding:0; border:0; min-width:0; }
+.sp-owner label,.sp-editor label { margin:12px 0; }
+.sp-owner .sp-toggle { flex-direction:row; align-items:center; }
+.sp-owner small,.sp-editor small { font-size:13px; font-weight:400; }
+.sp-url { overflow-wrap:anywhere; }
+.sp-owner textarea,.sp-editor textarea { font:inherit; border:1px solid var(--border); border-radius:6px; padding:10px; min-height:80px; resize:vertical; }
+.sp-public :focus-visible,.sp-owner :focus-visible,.sp-editor :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.sp-public summary,.monitor-card summary { cursor:pointer; }
+.sp-skeleton { padding:24px 0; }
+.sp-skeleton i { display:block; height:20px; margin:12px 0; border-radius:6px; background:var(--border); }
+.sp-skeleton i:first-child { width:55%; }
+@media(prefers-reduced-motion:no-preference) {
+  .sp-wrap,.sp-owner { animation:sp-enter .2s ease-out both; }
+  .sp-live { animation:sp-pulse 2s ease-in-out infinite alternate; }
+  .sp-bars button { transition:opacity .15s; }
+  .sp-bars button:hover { opacity:.8; }
+  @keyframes sp-enter { from { opacity:0; transform:translateY(4px); } }
+  @keyframes sp-pulse { to { opacity:.55; } }
+}
+.sp-public .sp-banner{display:flex;align-items:center;gap:16px;border-color:var(--signal,var(--border));background:color-mix(in srgb,var(--signal,var(--border)) 8%,var(--surface))}
+.sp-public .sp-banner .sp-pill:before{display:none}.sp-public .sp-top a,.sp-public footer a{text-decoration:none;color:var(--text)}.sp-public footer .pw-brand{font-size:15px}.sp-public footer .pw-brand b{font-size:19px;line-height:23px}.sp-public .sp-top{border-bottom:1px solid var(--border);padding-bottom:18px}.sp-public header small{display:block;margin-top:18px}.sp-public .sp-live{--signal:#a3ff12}.sp-public [data-state=partial_outage]{--signal:#ffb020}.sp-public [data-state=operational]{--signal:#96c900}
+.sp-banner{flex-wrap:wrap}.sp-banner small{margin-left:auto;font-size:13px;font-weight:500}.bar-detail{display:block;min-height:1.5em}.sp-public .sp-live{animation:pulse-signal 2.4s ease-in-out infinite}

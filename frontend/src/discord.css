@@ -1,0 +1,19 @@
+.discord-mark { display: inline-block; flex: none; width: 24px; height: auto; vertical-align: middle; }
+.landing .hero-discord { display: inline-flex; align-items: baseline; gap: .3em; color: var(--accent-soft); font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
+.hero-discord .discord-mark { width: 1em; align-self: center; }
+#discord-alerts { scroll-margin-top: 90px; }
+#discord-alerts .discord-mark { height: 32px; object-fit: contain; }
+.discord-login-note { display: flex; align-items: flex-start; gap: 12px; margin-top: 24px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; text-align: left; }
+.discord-login-note .discord-mark { margin-top: 2px; }
+.discord-login-note strong { font-size: 15px; color: var(--text); }
+.discord-login-note p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: var(--text-muted); }
+@media (prefers-reduced-motion: no-preference) {
+  :is(#discord-alerts, .hero-discord, .discord-login-note):hover .discord-mark { animation: discord-nod .45s ease-in-out; }
+  @keyframes discord-nod { 40% { transform: translateY(-2px) rotate(-5deg); } }
+}
+.discord-setting { padding: 16px; margin-block: 14px; text-align: left; background: #f4f6ff; color: #243451; border: 1px solid #d6dcf3; border-radius: 10px; }
+.discord-setting span, .discord-enabled { display: inline-flex; align-items: center; gap: 8px; }
+.discord-setting small { font-weight: 400; }
+.discord-setting input { min-width: 0; background: white; color: #172637; }
+.discord-enabled { padding: 3px 10px; margin-right: 8px; border-radius: 20px; background: #edf5e6; color: #335125; }
+.discord-enabled img { width: 17px; }

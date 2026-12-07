@@ -1,0 +1,86 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "@fontsource-variable/jetbrains-mono";
+@theme {
+  --color-lime-action: #c6ff00;
+  --color-info: #3b82f6;
+  --radius-panel: 12px;
+}
+:root {
+  --sans: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --heading: var(--sans);
+  --mono: "JetBrains Mono Variable", monospace;
+  --lime: #c6ff00;
+  --bg: #f6f7f9;
+  --surface: white;
+  --text: #181d24;
+  --text-muted: #53606b;
+  --border: #dfe3e6;
+  --soft: #eff2f3;
+  --success: #598000;
+  --danger: #b82635;
+  --accent: var(--lime);
+  --accent-soft: #235cc3;
+  color-scheme: light;
+  font: 15px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+:root[data-pulse-theme="dark"] {
+  --bg: #0b0d10;
+  --surface: #12151a;
+  --text: #f3f6f7;
+  --text-muted: #a3acba;
+  --border: #323840;
+  --soft: #20252b;
+  --success: #a3ff12;
+  --danger: #ff7779;
+  --accent-soft: #82adff;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+a {
+  color: var(--accent-soft);
+}
+:focus-visible {
+  outline: 3px solid #799e00;
+  outline-offset: 3px;
+}
+::selection {
+  background: #c6ff00;
+  color: #111;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button svg {
+  flex: none;
+}
+code,
+.url,
+dd {
+  font-family: var(--mono);
+}

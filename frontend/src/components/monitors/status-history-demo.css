@@ -1,0 +1,9 @@
+.history-demo figure { margin:24px 0 16px; }
+.history-demo figcaption,.history-axis,.history-secondary { display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
+.history-demo figcaption,.history-secondary { font-size:14px; font-weight:600; }
+.history-demo figcaption span,.history-secondary span { font-size:12px; font-weight:500; color:var(--success); }
+.history-demo [data-down=true] { color:var(--danger); }
+.history-demo .history-line { height:96px; width:100%; aspect-ratio:auto; margin-top:8px; }
+.history-axis { padding-inline:42px 8px; font:12px/1.5 var(--mono); color:var(--text-muted); }
+.history-secondary { padding-top:12px; border-top:1px solid var(--border); }
+.history-demo .history-note { display:flex; align-items:center; gap:7px; margin:14px 0 0; color:var(--text-muted); font-size:13px; }
