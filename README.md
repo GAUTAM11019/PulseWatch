@@ -4,13 +4,7 @@
 
 PulseWatch monitors HTTPS endpoints, tracks response times, and opens incidents after repeated failures. Owners can send outage and recovery alerts to Discord and publish selected monitors, incident updates, and post-mortems on a public status page.
 
-React + Vite · Express · MongoDB · node-cron
-
-**Live demo:** [App](TODO_APP_URL) · [Sample status page](TODO_STATUS_PAGE_URL)
-
-![PulseWatch Dashboard](./docs/dashboard.png)
-
-![Public status page](./docs/status-page.png)
+**Deployed app:** [PulseWatch](https://pulse-watch-bygautam.vercel.app/)
 
 ## Features
 
