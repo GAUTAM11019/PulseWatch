@@ -220,12 +220,14 @@ npx playwright test
 
 ## Deployment
 
+The deployed backend is [PulseWatch API](https://pulsewatch-0uc9.onrender.com). Its health endpoint is [GET /health](https://pulsewatch-0uc9.onrender.com/health).
+
 On free hosting tiers, the backend may sleep when idle. Scheduled checks pause while it is asleep.
 
 | Target | Root | Build and runtime |
 |---|---|---|
 | Render web service | `backend` | Build with `npm ci`, start with `npm start`. Set `MONGO_URI` and `JWT_SECRET`. The server reads `PORT`. |
-| Vercel | `frontend` | Build with `npm run build`, publish `dist`, and set `VITE_API_URL` to the backend origin at build time. Route client-side paths to `index.html`. |
+| Vercel | `frontend` | Build with `npm run build`, publish `dist`, and set `VITE_API_URL=https://pulsewatch-0uc9.onrender.com` at build time. Route client-side paths to `index.html`. |
 
 ## Known limitations & next steps
 

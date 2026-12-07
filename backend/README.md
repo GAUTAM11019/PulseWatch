@@ -49,4 +49,6 @@ To include the [MongoDB aggregation integration test](tests/statusPages.mongo.te
 
 ## Deployment
 
+The deployed API is [PulseWatch on Render](https://pulsewatch-0uc9.onrender.com). Check its connection state at [GET /health](https://pulsewatch-0uc9.onrender.com/health).
+
 Install dependencies with `npm ci` and start the service with `npm start`. Configure the environment variables on the host. Scheduling runs inside the API process, so checks pause while the host sleeps. Multiple API instances can pick up the same due monitor because the scheduler has no shared job queue.

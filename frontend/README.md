@@ -39,4 +39,4 @@ Open the URL printed by Vite. The API origin defaults to `http://localhost:5000`
 | `npm run preview` | Serve the production bundle locally after building. |
 | `npx playwright install` followed by `npx playwright test` | Run the bundled browser examples. They target playwright.dev. PulseWatch workflows currently have no coverage in this suite. |
 
-For static hosting, set `VITE_API_URL` before the build, publish `dist/`, and configure a fallback to `index.html` so direct visits to dashboard and status-page URLs reach React Router.
+Production builds use `https://pulsewatch-0uc9.onrender.com` from `.env.production`. A hosting environment variable named `VITE_API_URL` overrides this value. For static hosting, publish `dist/`, and configure a fallback to `index.html` so direct visits to dashboard and status-page URLs reach React Router.
